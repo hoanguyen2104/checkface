@@ -282,13 +282,13 @@ async function captureAndUpload() {
         const rawText = await res.text();
         if (res.ok) {
             console.log('Upload OK:', rawText);
-            alert('Đã chụp và gửi ảnh thành công!');
+            // alert('Đã chụp và gửi ảnh thành công!');
         } else {
-            alert(`Lỗi API (${res.status}): ${rawText.slice(0, 150)}`);
+            // alert(`Lỗi API (${res.status}): ${rawText.slice(0, 150)}`);
         }
     } catch (err) {
         console.error('Upload error:', err);
-        alert('Không gửi được ảnh: ' + err.message);
+        // alert('Không gửi được ảnh: ' + err.message);
     } finally {
         isUploading = false;
     }
